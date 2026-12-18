@@ -1,7 +1,7 @@
 /**
  * WRSC 2027 Program Progression Map — Standalone Web Component for Wix
  *
- * Tag name: <my-element></my-element>
+ * Tag name: <wix-default-custom-element></wix-default-custom-element>
  * Optional attributes:
  *   - initial-stage="sea-urchins-1"
  *   - track-filter="all" | "school" | "race" | "clinics" | "hs"
