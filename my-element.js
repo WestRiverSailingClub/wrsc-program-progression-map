@@ -1,7 +1,7 @@
 /**
  * WRSC 2027 Program Progression Map — Standalone Web Component for Wix
  *
- * Tag name: <wix-default-custom-element></wix-default-custom-element>
+ * Tag name: <my-element></my-element>
  * Optional attributes:
  *   - initial-stage="sea-urchins-1"
  *   - track-filter="all" | "school" | "race" | "clinics" | "hs"
@@ -568,85 +568,37 @@ class MyElement extends HTMLElement {
           -ms-overflow-style: none;
         }
 
-        .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 12px 12px 24px; overflow: visible; }
-        @media (min-width: 640px) { .wrap { padding: 16px 20px 28px; } }
+        .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 8px 12px 16px; overflow: visible; }
+        @media (min-width: 640px) { .wrap { padding: 10px 16px 20px; } }
 
-        .toolbar {
-          background: rgba(248, 250, 252, 0.94);
-          border: 1px solid rgba(226, 232, 240, 0.85);
-          border-radius: 16px;
-          padding: 10px 14px;
-          display: flex;
-          flex-wrap: wrap;
-          align-items: center;
-          justify-content: space-between;
-          gap: 10px;
-          margin-bottom: 18px;
-          overflow: visible;
-        }
-        .filter-group {
-          display: flex;
-          flex-wrap: wrap;
-          align-items: center;
-          gap: 6px;
-          overflow: visible;
-          max-width: 100%;
-        }
-        .filter-label {
-          font-size: 11px;
-          font-weight: 700;
-          color: #94a3b8;
-          text-transform: uppercase;
-          letter-spacing: 0.08em;
-          margin-right: 4px;
-          display: none;
-        }
-        @media (min-width: 640px) { .filter-label { display: inline; } }
-
-        .filter-btn {
-          appearance: none;
-          border: 1px solid #e2e8f0;
-          background: #ffffff;
-          color: #334155;
-          font-family: inherit;
-          font-size: 12px;
-          font-weight: 600;
-          padding: 7px 12px;
-          border-radius: 999px;
-          cursor: pointer;
-          display: inline-flex;
-          align-items: center;
-          gap: 6px;
-          white-space: nowrap;
-          transition: all 0.16s ease;
-        }
-        .filter-btn.is-active {
-          background: #063749;
-          border-color: #063749;
-          color: #ffffff;
-        }
-        .dot { width: 10px; height: 10px; border-radius: 999px; display: inline-block; flex-shrink: 0; }
-
-        .grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
-        @media (min-width: 960px) { .grid { grid-template-columns: 7fr 5fr; gap: 24px; } }
+        .grid { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
+        @media (min-width: 960px) { .grid { grid-template-columns: 6fr 6fr; gap: 20px; } }
 
         .card {
           background: #ffffff;
           border: 1px solid rgba(226, 232, 240, 0.9);
-          border-radius: 24px;
+          border-radius: 20px;
           box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
           overflow: clip;
         }
-        .map-card { padding: 16px; }
-        @media (min-width: 640px) { .map-card { padding: 24px; } }
+        .map-card { padding: 12px 16px; }
+        @media (min-width: 640px) { .map-card { padding: 16px 20px; } }
 
-        .map-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+        .map-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
         .map-kicker { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #94a3b8; }
         .map-hint { font-size: 12px; color: #64748b; display: inline-flex; align-items: center; gap: 8px; }
         .pulse-dot { width: 8px; height: 8px; border-radius: 999px; background: #63B8A7; box-shadow: 0 0 0 4px rgba(99, 184, 167, 0.25); }
 
-        .svg-wrap { width: 100%; overflow: visible; }
-        #programSvg { display: block; width: 100%; height: auto; max-width: 680px; margin: 0 auto; user-select: none; }
+        .svg-wrap { width: 100%; overflow: visible; display: flex; justify-content: center; }
+        #programSvg {
+          display: block;
+          width: auto;
+          height: auto;
+          max-width: 100%;
+          max-height: 550px;
+          margin: 0 auto;
+          user-select: none;
+        }
 
         .svg-station { cursor: pointer; outline: none; transition: opacity 0.22s ease; }
         .svg-station .station-dot { transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1); transform-box: fill-box; transform-origin: center; }
@@ -666,49 +618,43 @@ class MyElement extends HTMLElement {
         .svg-pill:hover { filter: brightness(0.94); }
 
         .legend {
-          margin-top: 16px; padding-top: 14px; border-top: 1px solid #f1f5f9;
+          margin-top: 8px; padding-top: 10px; border-top: 1px solid #f1f5f9;
           display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-          gap: 12px; font-size: 12px; color: #475569;
+          gap: 8px; font-size: 11px; color: #475569;
         }
-        .legend-items { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-        .legend-item { display: inline-flex; align-items: center; gap: 6px; }
-        .entry-swatch { width: 16px; height: 16px; border-radius: 999px; background: #9B7E84; display: inline-flex; align-items: center; justify-content: center; }
-        .entry-swatch > span { width: 9px; height: 9px; border-radius: 999px; background: #fff; border: 2px solid #63B8A7; }
-        .clinic-swatch { width: 18px; border-top: 2px dotted #EE9B48; display: inline-block; }
-        .guide-link { appearance: none; border: 0; background: none; padding: 0; font-family: inherit; font-size: 12px; font-weight: 700; color: #063749; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+        .legend-items { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+        .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+        .entry-swatch { width: 14px; height: 14px; border-radius: 999px; background: #9B7E84; display: inline-flex; align-items: center; justify-content: center; }
+        .entry-swatch > span { width: 8px; height: 8px; border-radius: 999px; background: #fff; border: 2px solid #63B8A7; }
+        .clinic-swatch { width: 16px; border-top: 2px dotted #EE9B48; display: inline-block; }
+        .guide-link { appearance: none; border: 0; background: none; padding: 0; font-family: inherit; font-size: 11px; font-weight: 700; color: #063749; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
         .detail-panel { overflow: visible; }
-        @media (min-width: 960px) { .detail-panel { position: sticky; top: 16px; } }
-        .accent-bar { height: 8px; width: 100%; background: #63B8A7; transition: background-color 0.25s ease; border-radius: 23px 23px 0 0; }
-        .detail-body { padding: 20px; }
-        @media (min-width: 640px) { .detail-body { padding: 24px; } }
-        .detail-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+        @media (min-width: 960px) { .detail-panel { position: sticky; top: 12px; } }
+        .accent-bar { height: 7px; width: 100%; background: #63B8A7; transition: background-color 0.25s ease; border-radius: 19px 19px 0 0; }
+        .detail-body { padding: 16px; }
+        @media (min-width: 640px) { .detail-body { padding: 20px; } }
+        .detail-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
         .track-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
         .track-badge-dot { width: 8px; height: 8px; border-radius: 999px; }
-        .stage-select { font-family: inherit; font-size: 12px; font-weight: 600; color: #334155; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 7px 10px; max-width: 215px; }
-        .detail-title { margin: 0; font-size: 26px; font-weight: 800; color: #063749; letter-spacing: -0.02em; line-height: 1.2; }
-        .detail-subtitle { margin: 6px 0 12px; font-size: 13px; font-weight: 600; color: #64748b; }
-        .program-banner { margin-bottom: 14px; padding: 12px 14px; border-radius: 16px; background: rgba(6, 55, 73, 0.04); border: 1px solid rgba(6, 55, 73, 0.1); font-size: 12px; color: #475569; line-height: 1.55; }
+        .stage-select { font-family: inherit; font-size: 12px; font-weight: 600; color: #334155; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 6px 10px; max-width: 215px; }
+        .detail-title { margin: 0; font-size: 24px; font-weight: 800; color: #063749; letter-spacing: -0.02em; line-height: 1.2; }
+        .detail-subtitle { margin: 4px 0 10px; font-size: 12px; font-weight: 600; color: #64748b; }
+        .program-banner { margin-bottom: 12px; padding: 10px 12px; border-radius: 14px; background: rgba(6, 55, 73, 0.04); border: 1px solid rgba(6, 55, 73, 0.1); font-size: 12px; color: #475569; line-height: 1.5; }
         .hidden { display: none !important; }
-        .detail-desc { margin: 0 0 18px; font-size: 15px; color: #334155; line-height: 1.6; }
-        .spec-box { padding: 14px; border-radius: 16px; background: #f8fafc; border: 1px solid rgba(226, 232, 240, 0.8); margin-bottom: 12px; }
-        .spec-kicker { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin-bottom: 4px; }
-        .spec-val { font-size: 14px; font-weight: 700; color: #0f172a; }
-        .prereq-box { padding: 12px 14px; border-radius: 16px; background: #f8fafc; border: 1px solid rgba(226, 232, 240, 0.8); font-size: 12px; color: #334155; margin-bottom: 18px; line-height: 1.5; }
-        .section-kicker { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: #94a3b8; margin: 0 0 8px; display: block; }
-        .table-wrap { overflow: visible; border: 1px solid rgba(226, 232, 240, 0.85); border-radius: 16px; }
-        table { width: 100%; border-collapse: collapse; background: #ffffff; }
-        th { padding: 8px 12px; text-align: left; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #64748b; background: #f8fafc; border-bottom: 1px solid #e2e8f0; }
-        td { padding: 8px 12px; font-size: 12px; color: #334155; border-bottom: 1px solid #f1f5f9; }
-        tr:last-child td { border-bottom: 0; }
-        .footnote { font-size: 11px; color: #64748b; margin-top: 8px; line-height: 1.45; }
-        .action-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-        .action-btn, .nav-btn { appearance: none; border: 0; background: #f1f5f9; color: #063749; font-family: inherit; font-size: 12px; font-weight: 700; padding: 8px 13px; border-radius: 999px; cursor: pointer; transition: background-color 0.15s ease; }
+        .detail-desc { margin: 0 0 14px; font-size: 14px; color: #334155; line-height: 1.55; }
+        .spec-box { padding: 12px; border-radius: 14px; background: #f8fafc; border: 1px solid rgba(226, 232, 240, 0.8); margin-bottom: 10px; }
+        .spec-kicker { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin-bottom: 3px; }
+        .spec-val { font-size: 13px; font-weight: 700; color: #0f172a; }
+        .prereq-box { padding: 10px 12px; border-radius: 14px; background: #f8fafc; border: 1px solid rgba(226, 232, 240, 0.8); font-size: 12px; color: #334155; margin-bottom: 14px; line-height: 1.45; }
+        .section-kicker { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: #94a3b8; margin: 0 0 6px; display: block; }
+        .action-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .action-btn, .nav-btn { appearance: none; border: 0; background: #f1f5f9; color: #063749; font-family: inherit; font-size: 12px; font-weight: 700; padding: 7px 12px; border-radius: 999px; cursor: pointer; transition: background-color 0.15s ease; }
         .action-btn:hover, .nav-btn:hover { background: #e2e8f0; }
-        .skills-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 8px; font-size: 14px; color: #334155; }
-        .skills-list li { display: flex; align-items: flex-start; gap: 10px; line-height: 1.45; }
-        .skill-dot { width: 8px; height: 8px; border-radius: 999px; margin-top: 6px; flex-shrink: 0; }
-        .nav-grid { border-top: 1px solid #f1f5f9; padding-top: 18px; display: grid; grid-template-columns: 1fr; gap: 14px; }
+        .skills-list { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 6px; font-size: 13px; color: #334155; }
+        .skills-list li { display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; }
+        .skill-dot { width: 7px; height: 7px; border-radius: 999px; margin-top: 6px; flex-shrink: 0; }
+        .nav-grid { border-top: 1px solid #f1f5f9; padding-top: 14px; display: grid; grid-template-columns: 1fr; gap: 12px; }
         @media (min-width: 640px) { .nav-grid { grid-template-columns: 1fr 1fr; } }
         .nav-pills { display: flex; flex-wrap: wrap; gap: 6px; }
         .muted-none { font-size: 12px; color: #94a3b8; font-style: italic; }
@@ -732,17 +678,6 @@ class MyElement extends HTMLElement {
       </style>
 
       <div class="wrap" id="componentRoot">
-        <div class="toolbar">
-          <div class="filter-group" id="trackFilterGroup">
-            <span class="filter-label">Tracks:</span>
-            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
-            <button type="button" class="filter-btn" data-filter="school"><span class="dot" style="background:#63B8A7"></span>Sailing School</button>
-            <button type="button" class="filter-btn" data-filter="race"><span class="dot" style="background:#D31B1B"></span>Racing</button>
-            <button type="button" class="filter-btn" data-filter="clinics"><span class="dot" style="background:#EE9B48"></span>Clinics &amp; Off Season</button>
-            <button type="button" class="filter-btn" data-filter="hs"><span class="dot" style="background:#063749"></span>High School</button>
-          </div>
-        </div>
-
         <div class="grid">
           <section class="card map-card">
             <div class="map-header">
@@ -925,7 +860,7 @@ class MyElement extends HTMLElement {
 
               <div class="action-row hidden" id="detailActionButtons"></div>
 
-              <div style="margin-bottom:20px">
+              <div style="margin-bottom:16px">
                 <h3 class="section-kicker">Key Skills &amp; Program Highlights</h3>
                 <ul class="skills-list" id="detailSkills"></ul>
               </div>
@@ -969,12 +904,6 @@ class MyElement extends HTMLElement {
   _bindEvents() {
     const root = this.shadowRoot;
     if (!root) return;
-
-    root.querySelectorAll('.filter-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        this.setTrackFilter(btn.getAttribute('data-filter') || 'all');
-      });
-    });
 
     root.querySelectorAll('[data-stage]').forEach((el) => {
       const handler = () => {
@@ -1040,9 +969,6 @@ class MyElement extends HTMLElement {
     const root = this.shadowRoot;
     if (!root) return;
     this.activeTrackFilter = filter || 'all';
-    root.querySelectorAll('.filter-btn').forEach((btn) => {
-      btn.classList.toggle('is-active', btn.getAttribute('data-filter') === this.activeTrackFilter);
-    });
     root.querySelectorAll('.track-el').forEach((el) => {
       const tracks = (el.getAttribute('data-track') || '').split(/\s+/);
       const matches = this.activeTrackFilter === 'all' || tracks.includes(this.activeTrackFilter);
@@ -1237,6 +1163,6 @@ class MyElement extends HTMLElement {
   }
 }
 
-if (!customElements.get('wix-default-custom-element')) {
-  customElements.define('wix-default-custom-element', MyElement);
+if (!customElements.get('my-element')) {
+  customElements.define('my-element', MyElement);
 }
