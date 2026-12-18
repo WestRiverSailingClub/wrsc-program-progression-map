@@ -1237,6 +1237,6 @@ class MyElement extends HTMLElement {
   }
 }
 
-if (!customElements.get('my-element')) {
-  customElements.define('my-element', MyElement);
+if (!customElements.get('wix-default-custom-element')) {
+  customElements.define('wix-default-custom-element', MyElement);
 }
