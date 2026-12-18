@@ -1,7 +1,7 @@
 /**
  * WRSC 2027 Program Progression Map — Standalone Web Component for Wix
  *
- * Tag name: <my-element></my-element>
+ * Tag name: <wix-default-custom-element></wix-default-custom-element>
  * Optional attributes:
  *   - initial-stage="sea-urchins-1"
  *   - track-filter="all" | "school" | "race" | "clinics" | "hs"
@@ -755,4 +755,415 @@ class MyElement extends HTMLElement {
                   <rect x="120" y="319" width="236" height="42" rx="10" fill="transparent" />
                   <circle class="active-halo" cx="330" cy="340" r="22" fill="#63B8A7" />
                   <g class="station-dot"><circle cx="330" cy="340" r="16" fill="#9B7E84" /><circle cx="330" cy="340" r="10.5" fill="#ffffff" stroke="#63B8A7" stroke-width="5.5" /></g>
-                  <text class="station-label
+                  <text class="station-label" x="304" y="347" text-anchor="end" font-size="22" font-weight="500" fill="#1e293b">beginner optis</text>
+                </g>
+                <g class="svg-station track-el track-school" data-stage="intermediate-optis" data-track="school" tabindex="0" role="button">
+                  <rect x="100" y="394" width="254" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="330" cy="415" r="20" fill="#63B8A7" />
+                  <g class="station-dot"><circle cx="330" cy="415" r="10.5" fill="#ffffff" stroke="#63B8A7" stroke-width="5.5" /></g>
+                  <text class="station-label" x="304" y="422" text-anchor="end" font-size="22" font-weight="500" fill="#1e293b">intermediate optis</text>
+                </g>
+                <g class="svg-station track-el track-school" data-stage="advanced-optis" data-track="school" tabindex="0" role="button">
+                  <rect x="120" y="469" width="234" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="330" cy="490" r="20" fill="#63B8A7" />
+                  <g class="station-dot"><circle cx="330" cy="490" r="10.5" fill="#ffffff" stroke="#63B8A7" stroke-width="5.5" /></g>
+                  <text class="station-label" x="304" y="497" text-anchor="end" font-size="22" font-weight="500" fill="#1e293b">advanced optis</text>
+                </g>
+                <g class="svg-station track-el track-school" data-stage="beginner-420s" data-track="school" tabindex="0" role="button">
+                  <rect x="120" y="594" width="236" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="330" cy="615" r="22" fill="#63B8A7" />
+                  <g class="station-dot"><circle cx="330" cy="615" r="16" fill="#9B7E84" /><circle cx="330" cy="615" r="10.5" fill="#ffffff" stroke="#63B8A7" stroke-width="5.5" /></g>
+                  <text class="station-label" x="304" y="622" text-anchor="end" font-size="22" font-weight="500" fill="#1e293b">beginner 420s</text>
+                </g>
+                <g class="svg-station track-el track-school" data-stage="advanced-420s" data-track="school" tabindex="0" role="button">
+                  <rect x="135" y="684" width="236" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="354" cy="705" r="20" fill="#63B8A7" />
+                  <g class="station-dot"><circle cx="354" cy="705" r="10.5" fill="#ffffff" stroke="#63B8A7" stroke-width="5.5" /></g>
+                  <text class="station-label" x="330" y="712" text-anchor="end" font-size="22" font-weight="500" fill="#1e293b">advanced 420s</text>
+                </g>
+                <g class="svg-station track-el track-race" data-stage="green-fleet" data-track="race" tabindex="0" role="button">
+                  <rect x="405" y="394" width="230" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="425" cy="415" r="20" fill="#D31B1B" />
+                  <g class="station-dot"><circle cx="425" cy="415" r="10.5" fill="#ffffff" stroke="#D31B1B" stroke-width="5.5" /></g>
+                  <text class="station-label" x="454" y="423" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">Green Fleet</text>
+                </g>
+                <g class="svg-station track-el track-clinics" data-stage="fall-spring-optis" data-track="clinics" tabindex="0" role="button">
+                  <rect x="415" y="443" width="285" height="40" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="436" cy="463" r="19" fill="#EE9B48" />
+                  <g class="station-dot"><circle cx="436" cy="463" r="10" fill="#ffffff" stroke="#EE9B48" stroke-width="5.5" /></g>
+                  <text class="station-label" x="458" y="471" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">Fall &amp; Spring Optis</text>
+                </g>
+                <g class="svg-station track-el track-race" data-stage="rwb-fleet" data-track="race" tabindex="0" role="button">
+                  <rect x="405" y="494" width="230" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="425" cy="515" r="20" fill="#D31B1B" />
+                  <g class="station-dot"><circle cx="425" cy="515" r="10.5" fill="#ffffff" stroke="#D31B1B" stroke-width="5.5" /></g>
+                  <text class="station-label" x="454" y="523" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">RWB fleet</text>
+                </g>
+                <g class="svg-station track-el track-race" data-stage="c420-ilca-race-teams" data-track="race" tabindex="0" role="button">
+                  <rect x="405" y="684" width="355" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="425" cy="705" r="20" fill="#D31B1B" />
+                  <g class="station-dot"><circle cx="425" cy="705" r="10.5" fill="#ffffff" stroke="#D31B1B" stroke-width="5.5" /></g>
+                  <text class="station-label" x="454" y="713" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">C420 &amp; ILCA Race Teams</text>
+                </g>
+                <g class="svg-station track-el track-clinics" data-stage="29er-clinics" data-track="clinics" tabindex="0" role="button">
+                  <rect x="415" y="732" width="235" height="40" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="436" cy="752" r="19" fill="#EE9B48" />
+                  <g class="station-dot"><circle cx="436" cy="752" r="10" fill="#ffffff" stroke="#EE9B48" stroke-width="5.5" /></g>
+                  <text class="station-label" x="458" y="760" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">29er Clinics</text>
+                </g>
+                <g class="svg-station track-el track-hs" data-stage="hs-jumpstart" data-track="hs" tabindex="0" role="button">
+                  <rect x="52" y="796" width="375" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="78" cy="818" r="22" fill="#063749" />
+                  <g class="station-dot"><circle cx="78" cy="818" r="16" fill="#9B7E84" /><circle cx="78" cy="818" r="10.5" fill="#ffffff" stroke="#063749" stroke-width="5.5" /></g>
+                  <text class="station-label" x="106" y="826" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">HS Jumpstart (8th to 12th)</text>
+                </g>
+                <g class="svg-station track-el track-hs" data-stage="grades-8-12" data-track="hs" tabindex="0" role="button">
+                  <rect x="52" y="848" width="375" height="42" rx="10" fill="transparent" />
+                  <circle class="active-halo" cx="78" cy="869" r="22" fill="#063749" />
+                  <g class="station-dot"><circle cx="78" cy="869" r="16" fill="#9B7E84" /><circle cx="78" cy="869" r="10.5" fill="#ffffff" stroke="#063749" stroke-width="5.5" /></g>
+                  <text class="station-label" x="106" y="877" text-anchor="start" font-size="22" font-weight="500" fill="#1e293b">Grades 8th through 12th</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="legend">
+              <div class="legend-items">
+                <span class="legend-item"><span class="entry-swatch"><span></span></span>Common Entry Point</span>
+                <span class="legend-item"><strong style="color:#D31B1B">&gt;</strong>Transfer to Race Team</span>
+                <span class="legend-item"><span class="clinic-swatch"></span>Off-Season / Clinic Line</span>
+              </div>
+              <button type="button" class="guide-link" data-modal="whatBoat">Not sure what boat? Open Boat Guide &rarr;</button>
+            </div>
+          </section>
+
+          <aside class="card detail-panel" id="detailPanel">
+            <div class="accent-bar" id="detailAccentBar"></div>
+            <div class="detail-body">
+              <div class="detail-top">
+                <span class="track-badge" id="detailTrackBadge">
+                  <span class="track-badge-dot" id="detailTrackDot"></span>
+                  <span id="detailTrackText">Sailing School</span>
+                </span>
+                <select class="stage-select" id="stageSelect" aria-label="Select a program stage"></select>
+              </div>
+
+              <h2 class="detail-title" id="detailTitle"></h2>
+              <p class="detail-subtitle" id="detailSubtitle"></p>
+              <div class="program-banner hidden" id="detailProgramBanner"></div>
+              <p class="detail-desc" id="detailDescription"></p>
+
+              <div class="spec-box">
+                <div class="spec-kicker">Ages &amp; Who It&rsquo;s For</div>
+                <div class="spec-val" id="detailAgeGrade"></div>
+              </div>
+
+              <div id="detailMetaExtra"></div>
+
+              <div class="action-row hidden" id="detailActionButtons"></div>
+
+              <div style="margin-bottom:16px">
+                <h3 class="section-kicker">Key Skills &amp; Program Highlights</h3>
+                <ul class="skills-list" id="detailSkills"></ul>
+              </div>
+
+              <div class="nav-grid">
+                <div>
+                  <span class="section-kicker">&larr; Previous Stage</span>
+                  <div class="nav-pills" id="prevStageButtons"></div>
+                </div>
+                <div>
+                  <span class="section-kicker">Next Stage &rarr;</span>
+                  <div class="nav-pills" id="nextStageButtons"></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="modal-backdrop hidden" id="infoModalBackdrop">
+        <div class="modal-card-shell">
+          <div class="modal-accent" id="infoModalAccent"></div>
+          <div class="modal-content">
+            <div class="modal-top">
+              <div>
+                <span class="section-kicker" id="infoModalBadge">Program Info</span>
+                <h3 class="modal-title" id="infoModalTitle"></h3>
+              </div>
+              <button type="button" class="modal-close" id="infoModalClose" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body" id="infoModalBody"></div>
+            <div class="modal-actions">
+              <button type="button" class="modal-primary" id="infoModalOk">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  _bindEvents() {
+    const root = this.shadowRoot;
+    if (!root) return;
+
+    root.querySelectorAll('[data-stage]').forEach((el) => {
+      const handler = () => {
+        const stageId = el.getAttribute('data-stage');
+        if (stageId) this.selectStage(stageId, true);
+      };
+      el.addEventListener('click', handler);
+      el.addEventListener('keydown', (e) => {
+        const key = e.key;
+        if (key === 'Enter' || key === ' ') {
+          e.preventDefault();
+          handler();
+        }
+      });
+    });
+
+    root.querySelectorAll('[data-modal]').forEach((el) => {
+      const handler = () => {
+        const modalKey = el.getAttribute('data-modal');
+        if (modalKey) this.openInfoModal(modalKey);
+      };
+      el.addEventListener('click', handler);
+      el.addEventListener('keydown', (e) => {
+        const key = e.key;
+        if (key === 'Enter' || key === ' ') {
+          e.preventDefault();
+          handler();
+        }
+      });
+    });
+
+    const select = root.getElementById('stageSelect');
+    if (select) {
+      select.addEventListener('change', () => this.selectStage(select.value, false));
+    }
+
+    const backdrop = root.getElementById('infoModalBackdrop');
+    if (backdrop) {
+      backdrop.addEventListener('click', (e) => {
+        if (e.target === backdrop) this.closeInfoModal();
+      });
+    }
+
+    const closeBtn = root.getElementById('infoModalClose');
+    if (closeBtn) closeBtn.addEventListener('click', () => this.closeInfoModal());
+
+    const okBtn = root.getElementById('infoModalOk');
+    if (okBtn) okBtn.addEventListener('click', () => this.closeInfoModal());
+  }
+
+  _populateStageSelect() {
+    const root = this.shadowRoot;
+    if (!root) return;
+    const select = root.getElementById('stageSelect');
+    if (!select) return;
+    select.innerHTML = Object.values(this.stages)
+      .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.title)}</option>`)
+      .join('');
+    select.value = this.activeStageId;
+  }
+
+  setTrackFilter(filter) {
+    const root = this.shadowRoot;
+    if (!root) return;
+    this.activeTrackFilter = filter || 'all';
+    root.querySelectorAll('.track-el').forEach((el) => {
+      const tracks = (el.getAttribute('data-track') || '').split(/\s+/);
+      const matches = this.activeTrackFilter === 'all' || tracks.includes(this.activeTrackFilter);
+      el.setAttribute('opacity', matches ? '1' : '0.16');
+    });
+  }
+
+  _renderNavButtons(containerId, ids) {
+    const root = this.shadowRoot;
+    if (!root) return;
+    const container = root.getElementById(containerId);
+    if (!container) return;
+    if (!ids || ids.length === 0) {
+      container.innerHTML = '<span class="muted-none">None</span>';
+      return;
+    }
+    container.innerHTML = ids
+      .map((id) => {
+        const target = this.stages[id];
+        if (!target) return '';
+        return `<button type="button" class="nav-btn" data-nav-id="${escapeHtml(id)}">${escapeHtml(target.title)}</button>`;
+      })
+      .join('');
+    container.querySelectorAll('[data-nav-id]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const navId = btn.getAttribute('data-nav-id');
+        if (navId) this.selectStage(navId, false);
+      });
+    });
+  }
+
+  selectStage(stageId, scrollPanelOnMobile = false) {
+    const root = this.shadowRoot;
+    if (!root) return;
+    const stage = this.stages[stageId] || this.stages['sea-urchins-1'];
+    if (!stage) return;
+    this.activeStageId = stage.id;
+
+    root.querySelectorAll('.svg-station').forEach((node) => {
+      node.setAttribute('data-stage-active', node.getAttribute('data-stage') === stage.id ? 'true' : 'false');
+    });
+
+    const select = root.getElementById('stageSelect');
+    if (select) select.value = stage.id;
+
+    const color = stage.color || '#63B8A7';
+    const accentBar = root.getElementById('detailAccentBar');
+    if (accentBar) accentBar.style.backgroundColor = color;
+
+    const badge = root.getElementById('detailTrackBadge');
+    if (badge) {
+      badge.style.backgroundColor = `${color}22`;
+      badge.style.color = color === '#EE9B48' ? '#9A5B13' : color;
+    }
+    const trackDot = root.getElementById('detailTrackDot');
+    if (trackDot) trackDot.style.backgroundColor = color;
+    const trackText = root.getElementById('detailTrackText');
+    if (trackText) trackText.textContent = stage.trackLabel || 'Program';
+
+    const titleEl = root.getElementById('detailTitle');
+    if (titleEl) titleEl.textContent = stage.title || '';
+    const subtitleEl = root.getElementById('detailSubtitle');
+    if (subtitleEl) subtitleEl.textContent = stage.subtitle || '';
+
+    const banner = root.getElementById('detailProgramBanner');
+    if (banner) {
+      banner.textContent = stage.programBanner || '';
+      banner.classList.toggle('hidden', !stage.programBanner);
+    }
+
+    const descEl = root.getElementById('detailDescription');
+    if (descEl) descEl.textContent = stage.description || '';
+    const ageEl = root.getElementById('detailAgeGrade');
+    if (ageEl) ageEl.textContent = stage.ageGrade || '';
+
+    const metaExtra = root.getElementById('detailMetaExtra');
+    if (metaExtra) {
+      metaExtra.innerHTML = stage.prereq
+        ? `<div class="prereq-box"><strong>Prerequisites:</strong> ${escapeHtml(stage.prereq)}</div>`
+        : '';
+    }
+
+    const actionRow = root.getElementById('detailActionButtons');
+    if (actionRow) {
+      const buttons = Array.isArray(stage.actionButtons) ? stage.actionButtons : [];
+      if (buttons.length === 0) {
+        actionRow.innerHTML = '';
+        actionRow.classList.add('hidden');
+      } else {
+        actionRow.classList.remove('hidden');
+        actionRow.innerHTML = buttons
+          .map((btn) => {
+            if (btn.modal) {
+              return `<button type="button" class="action-btn" data-action-modal="${escapeHtml(btn.modal)}">${escapeHtml(btn.label)}</button>`;
+            }
+            if (btn.actionStage) {
+              return `<button type="button" class="action-btn" data-action-stage="${escapeHtml(btn.actionStage)}">${escapeHtml(btn.label)}</button>`;
+            }
+            return '';
+          })
+          .join('');
+
+        actionRow.querySelectorAll('[data-action-modal]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const modalKey = btn.getAttribute('data-action-modal');
+            if (modalKey) this.openInfoModal(modalKey);
+          });
+        });
+
+        actionRow.querySelectorAll('[data-action-stage]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const targetStage = btn.getAttribute('data-action-stage');
+            if (targetStage) this.selectStage(targetStage, false);
+          });
+        });
+      }
+    }
+
+    const skillsEl = root.getElementById('detailSkills');
+    if (skillsEl) {
+      skillsEl.innerHTML = (stage.skills || [])
+        .map(
+          (s) =>
+            `<li><span class="skill-dot" style="background:${escapeHtml(color)}"></span><span>${escapeHtml(s)}</span></li>`
+        )
+        .join('');
+    }
+
+    this._renderNavButtons('prevStageButtons', stage.prev);
+    this._renderNavButtons('nextStageButtons', stage.next);
+
+    if (scrollPanelOnMobile && document.documentElement.clientWidth < 960) {
+      const panel = root.getElementById('detailPanel');
+      if (panel && typeof panel.scrollIntoView === 'function') {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    this.dispatchEvent(
+      new CustomEvent('stage-change', {
+        detail: { stageId: stage.id, stage },
+        bubbles: true,
+        composed: true
+      })
+    );
+
+    this._postHeightToWix();
+  }
+
+  openInfoModal(key) {
+    const root = this.shadowRoot;
+    if (!root) return;
+    const info = INFO_MODALS[key];
+    if (!info) return;
+    const accent = root.getElementById('infoModalAccent');
+    if (accent) accent.style.backgroundColor = info.accent || '#063749';
+    const badge = root.getElementById('infoModalBadge');
+    if (badge) badge.textContent = info.badge || 'Program Info';
+    const title = root.getElementById('infoModalTitle');
+    if (title) title.textContent = info.title || '';
+    const body = root.getElementById('infoModalBody');
+    if (body) body.innerHTML = info.html || '';
+    const backdrop = root.getElementById('infoModalBackdrop');
+    if (backdrop) backdrop.classList.remove('hidden');
+  }
+
+  closeInfoModal() {
+    const root = this.shadowRoot;
+    if (!root) return;
+    const backdrop = root.getElementById('infoModalBackdrop');
+    if (backdrop) backdrop.classList.add('hidden');
+  }
+
+  _postHeightToWix() {
+    if (window.parent === window) return;
+    const root = this.shadowRoot?.getElementById('componentRoot');
+    const height = Math.ceil(root ? root.getBoundingClientRect().height + 24 : document.body.scrollHeight);
+    window.parent.postMessage({ type: 'wrsc-embed-resize', height }, '*');
+  }
+
+  _setupResizeSync() {
+    if (typeof ResizeObserver !== 'undefined' && !this._resizeObserver) {
+      const root = this.shadowRoot?.getElementById('componentRoot');
+      if (root) {
+        this._resizeObserver = new ResizeObserver(() => {
+          window.requestAnimationFrame(() => this._postHeightToWix());
+        });
+        this._resizeObserver.observe(root);
+      }
+    }
+    window.requestAnimationFrame(() => this._postHeightToWix());
+  }
+}
+
+if (!customElements.get('wix-default-custom-element')) {
+  customElements.define('wix-default-custom-element', MyElement);
+}
